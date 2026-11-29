@@ -47,6 +47,18 @@
 
 <!DOCTYPE html>
 
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
@@ -416,11 +428,6 @@
 #research .research-grid-full>div{max-width:100%}
 #research .section-intro{max-width:100%;margin-bottom:22px}
 #research .section-intro>p{max-width:100%}
-#research .background-figure{margin:24px 0 30px}
-#research .background-figure figcaption{font-size:14px;font-weight:600;margin-bottom:10px}
-#research .background-image-slot{min-height:170px;border:1px dashed var(--line);border-radius:10px;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;padding:22px}
-#research .background-image-slot strong{font-size:14px;color:var(--ink)}
-#research .background-image-slot span{font-size:12px;color:var(--muted);max-width:62ch}
 #research h3{margin:20px 0 10px}
 #research .rq-section-heading{margin-top:48px!important;padding-top:12px;border-top:1px solid var(--line)}
 #research .question-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;align-items:start;padding:20px 0;border-top:1px solid var(--line)}
@@ -520,15 +527,6 @@ p{line-height:1.75}
 #research .section-intro{max-width:none;margin-bottom:24px}
 #research .section-intro>p{max-width:none}
 #research h3{margin:18px 0 10px}
-#research .background-figure{margin:22px 0 28px}
-#research .background-image-slot{
-  min-height:150px;
-  max-height:210px;
-  padding:20px;
-  border:1px dashed #cbd7d2;
-  border-radius:10px;
-  background:linear-gradient(135deg,#f7f9f8,#f0f4f2);
-}
 #research .rq-section-heading{
   margin-top:54px!important;
   padding:20px 0 8px;
@@ -1041,6 +1039,20 @@ p{line-height:1.75}
   line-height:1.65;
   color:var(--muted);
 }
+
+/* SPSS summary table: compact paired group rows with CI and effect size columns. */
+#spss-results .spss-summary-table{min-width:760px;font-size:12px;line-height:1.5}
+#spss-results .spss-summary-table th,
+#spss-results .spss-summary-table td{padding:10px 11px;vertical-align:middle}
+#spss-results .spss-summary-table tbody tr:nth-child(odd){border-top:1px solid var(--line)}
+#spss-results .spss-summary-table tbody tr:nth-child(even){border-bottom:1px solid var(--line)}
+#spss-results .spss-summary-table tbody th{font-weight:600;min-width:160px}
+
+#spss-results .spss-summary-table{min-width:1120px;font-size:12px;line-height:1.55}
+#spss-results .spss-summary-table th,
+#spss-results .spss-summary-table td{padding:11px 12px;vertical-align:middle;white-space:normal}
+#spss-results .spss-summary-table tbody th{min-width:165px;font-weight:650}
+#spss-results .spss-summary-table td{min-width:100px}
 </style>
 </head>
 <body>
@@ -1066,7 +1078,7 @@ p{line-height:1.75}
 </div>
 <section aria-labelledby="research-title" class="section" id="research"><div class="wrap">
 <div class="research-grid research-grid-full"><div>
-<div class="section-intro"><h2 id="research-title">Background</h2><p>Campus service information at XJTLU is distributed across the official website, official WeChat accounts, the XJTLU App and departmental pages. New students may not know which platform to use, which department is responsible, what documents are required or how to complete multi-step procedures. CMO AI provides a conversational route into campus information and is therefore worth evaluating in this setting [1].</p><figure class="background-figure"><figcaption>Campus information channels and CMO AI</figcaption><div class="background-image-slot"><strong>Background image placeholder</strong><span>Add your image as images/background.png and replace this placeholder with the same image element format used in Results.</span></div></figure></div><h3>Related Works</h3><p>Previous research suggests that conversational systems can support educational information seeking, but they do not automatically outperform traditional search. <strong>Education-domain information retrieval</strong> research found that user-centred conversational agents can improve trust and enjoyment, while effectiveness still depends on design [2]. Reviews of <strong>university chatbot support</strong> and <strong>chatbots in higher education</strong> describe their potential for student administration and information access, alongside challenges in maintaining accurate, domain-specific content [3], [4]. Research on the <strong>credibility of conversational answers</strong> further shows that conversational presentation can make inaccurate information harder to detect, reinforcing the need for source verification [5]. This study extends that discussion to XJTLU campus-service retrieval and open-ended planning.</p><h2 class="rq-section-heading">Research Questions and Hypotheses</h2>
+<div class="section-intro"><h2 id="research-title">Background</h2><p>Campus service information at XJTLU is distributed across the official website, official WeChat accounts, the XJTLU App and departmental pages. New students may not know which platform to use, which department is responsible, what documents are required or how to complete multi-step procedures. CMO AI provides a conversational route into campus information and is therefore worth evaluating in this setting [1].</p></div><h3>Related Works</h3><p>Previous research suggests that conversational systems can support educational information seeking, but they do not automatically outperform traditional search. <strong>Education-domain information retrieval</strong> research found that user-centred conversational agents can improve trust and enjoyment, while effectiveness still depends on design [2]. Reviews of <strong>university chatbot support</strong> and <strong>chatbots in higher education</strong> describe their potential for student administration and information access, alongside challenges in maintaining accurate, domain-specific content [3], [4]. Research on the <strong>credibility of conversational answers</strong> further shows that conversational presentation can make inaccurate information harder to detect, reinforcing the need for source verification [5]. This study extends that discussion to XJTLU campus-service retrieval and open-ended planning.</p><h2 class="rq-section-heading">Research Questions and Hypotheses</h2>
 <article class="question question-row"><div class="question-label">RQ1 · Simple Information Retrieval</div><div class="question-content"><h3>Does CMO AI improve the efficiency and accuracy of simple campus information retrieval?</h3><p><strong>H1:</strong> CMO AI access is expected to produce higher simple-task scores and shorter completion times. <strong>Measures:</strong> S1–S4 score, participant-level simple-block completion time and completion status.</p></div></article>
 <article class="question question-row"><div class="question-label">RQ2 · Open-ended Campus Planning</div><div class="question-content"><h3>Can CMO AI help students discover and integrate the campus services required for open-ended planning?</h3><p><strong>H2:</strong> CMO AI access is expected to improve information coverage and accuracy and reduce C1 completion time. <strong>Measures:</strong> C1 score, information coverage, accuracy, C1 time and interviews.</p></div></article><article class="question question-row">
 <div class="question-label">RQ3 · User Experience</div><div class="question-content"><h3>How does access to CMO AI influence students' perceived usability and workload?</h3><p><strong>H3a:</strong> Higher perceived usability with CMO AI. <strong>H3b:</strong> Lower perceived workload with CMO AI. <strong>Measures:</strong> 10-item SUS and simplified NASA-TLX.</p></div></article>
@@ -1114,8 +1126,8 @@ p{line-height:1.75}
 <p class="section-intro" style="margin-bottom:22px">The study combines objective task records, questionnaire scores and qualitative feedback to evaluate performance, planning quality, usability and workload.</p>
 <figure class="table-figure evaluation-data-figure"><figcaption>Table 2. Evaluation Data and Collection Methods</figcaption><div class="table-scroll"><table class="academic-table evaluation-data-table"><thead><tr><th scope="col">Evaluation area</th><th scope="col">Data to collect</th><th scope="col">Source / instrument</th><th scope="col">How it is assessed</th></tr></thead><tbody><tr><th scope="row">RQ1 · Simple retrieval</th><td>S1–S4 answers, task scores, completion status and each task duration; sum S1–S4 time per participant.</td><td>Task record form, submitted answers and official reference answers.</td><td>Simple score (0–100), accuracy and simple-block completion time.</td></tr><tr><th scope="row">RQ2 · Open-ended planning</th><td>C1 plan, coverage checklist, factual accuracy, completion status and C1 duration.</td><td>Final C1 plan, official service information and researcher scoring sheet.</td><td>C1 score (0–100), information coverage, accuracy and completion time.</td></tr><tr><th scope="row">RQ3 · User experience</th><td>10 SUS item responses (1–5) and six simplified NASA-TLX dimension ratings (1–7).</td><td>ISO 9241-11 usability framework [8], post-study SUS [9] and simplified NASA-TLX questionnaire [10].</td><td>Calculate the standard SUS score (0–100) and the six-dimension NASA-TLX composite; reverse-code Performance so lower composite scores indicate lower workload.</td></tr><tr><th scope="row">Qualitative evidence</th><td>Search strategies, source verification, conflicting information, missing steps and improvement suggestions.</td><td>Semi-structured interviews, open-ended responses and researcher observations [7], [11].</td><td>Code recurring patterns and summarise themes using thematic analysis.</td></tr></tbody></table></div></figure><div class="analysis-note">
 <h3>Statistical Analysis in SPSS</h3>
-<p>The planned outcomes were compared between the two independent groups using independent-samples t-tests in SPSS. Shapiro–Wilk was used to inspect distribution shape [12], and Levene's test to assess variance homogeneity [13]. The equal-variances-assumed row was reported when Levene p &gt; .05; otherwise the Welch row was used [14]. P-values are two-sided.</p>
-<p>Completion times were converted to total seconds for analysis and displayed as min:sec. The primary time outcomes were each participant's S1–S4 total and the C1 completion time.</p>
+<p>The inferential comparisons were conducted in SPSS using independent-samples t-tests for the simple-task score, C1 planning score, SUS and simplified NASA-TLX composite. With 7 valid cases per condition (14 analysed from 15 tested), Shapiro–Wilk was used to inspect distribution shape [12] and Levene's test to assess variance homogeneity [13]. The equal-variances-assumed row was used when Levene p &gt; .05; otherwise the Welch row was used [14]. All reported tests are two-sided and unadjusted. Task completion times were not subjected to inferential testing.</p>
+<p>For the descriptive time comparison, the GraphPad Prism source data were already stored as total seconds. Original m:ss entries were converted using total seconds = minutes × 60 + seconds. Task-level and block-level means were calculated from the seven participant records in each group and displayed as min:sec. The time figure is descriptive only; it does not show statistically significant differences or p-values.</p>
 </div>
 </div></div></section>
 <section aria-labelledby="materials-title" class="section" id="materials"><div class="wrap">
@@ -1222,7 +1234,7 @@ p{line-height:1.75}
 <div class="wrap">
 <div class="section-intro">
 <h2 id="results-title">Results and Analysis</h2>
-<p>The final analysed dataset contains 14 valid participants (7 per condition). Results are organised by RQ1–RQ3, combining quantitative comparisons with interview and observation themes. The task-level time chart is descriptive; inferential time comparisons use the S1–S4 block total and C1 separately.</p>
+<p>The final analysed dataset contains 14 valid participants (7 per condition) from 15 tested. Results are organised by RQ1–RQ3, combining quantitative comparisons with interview and observation themes. Inferential tests were conducted for task scores, SUS and NASA-TLX; task completion times are presented as descriptive comparisons only.</p>
 </div>
 <div aria-label="Current study sample" class="results-overview">
 <div class="result-stat"><span>Participants tested</span><strong>15</strong><small>All testing sessions</small></div>
@@ -1231,31 +1243,26 @@ p{line-height:1.75}
 <div class="result-stat"><span>Baseline group</span><strong>7</strong><small>Valid participants</small></div>
 </div><div class="table-section" id="spss-results">
 <h3 class="table-section-title accent-subheading">SPSS Independent-Samples T-Test Results</h3>
-<p class="small muted">Each condition included 7 valid participants. Values are mean ± SD. The table reports task scores, usability and perceived workload; completion-time outcomes are not included here.</p>
+<p class="small muted">Each condition included 7 valid participants (14 analysed from 15 tested). Values are M ± SD. Mean differences and confidence intervals are calculated as With CMO AI minus Baseline.</p>
 <figure class="table-figure">
-<figcaption>Table 3. Group Descriptives and Independent-Samples T-Test Results</figcaption>
-<div aria-label="SPSS independent-samples t-test results" class="table-scroll" role="region" tabindex="0">
-<table class="academic-table">
-<thead>
-<tr>
+<figcaption>Table 3. Group Descriptives and Independent-Samples t-Test Results</figcaption>
+<div aria-label="SPSS group descriptives, t tests, confidence intervals and effect sizes" class="table-scroll" role="region" tabindex="0">
+<table class="academic-table spss-summary-table">
+<thead><tr>
 <th scope="col">Outcome</th>
-<th scope="col">With CMO AI (n=7)</th>
-<th scope="col">Baseline (n=7)</th>
+<th scope="col">With CMO AI (M ± SD)</th>
+<th scope="col">Baseline (M ± SD)</th>
 <th scope="col">Levene p</th>
 <th scope="col">t (df)</th>
 <th scope="col">Two-sided p</th>
-</tr>
-</thead>
-<tbody>
-<tr><th scope="row">Simple-task score (0–100)</th><td>77.50 ± 20.67</td><td>55.00 ± 21.26</td><td>.896</td><td>2.008 (12)</td><td>.068</td></tr>
-<tr><th scope="row">C1 planning score (0–100)</th><td>61.90 ± 34.29</td><td>95.23 ± 8.15</td><td>.095</td><td>−2.502 (12)</td><td>.028</td></tr>
-<tr><th scope="row">SUS (0–100)</th><td>74.64 ± 6.84</td><td>51.07 ± 19.73</td><td>.060</td><td>2.987 (12)</td><td>.011</td></tr>
-<tr><th scope="row">Simplified NASA-TLX (1–7)</th><td>2.21 ± 0.98</td><td>3.98 ± 0.90</td><td>.859</td><td>−3.495 (12)</td><td>.004</td></tr>
-</tbody>
+<th scope="col">Mean difference; 95% CI</th>
+<th scope="col">Cohen's d; 95% CI</th>
+</tr></thead>
+<tbody><tr><th scope="row">Simple-task score (0–100)</th><td>77.50 ± 20.67</td><td>55.00 ± 21.26</td><td>1.000</td><td>2.008 (12)</td><td>.068</td><td>22.500; [−1.918, 46.918]</td><td>1.073 [−0.076, 2.185]</td></tr><tr><th scope="row">C1 planning score (0–100)</th><td>61.90 ± 34.29</td><td>95.23 ± 8.15</td><td>.001</td><td>−2.502 (6.676)</td><td>.042</td><td>−33.329; [−65.138, −1.519]</td><td>−1.337 [−2.489, −0.142]</td></tr><tr><th scope="row">SUS (0–100)</th><td>74.64 ± 6.84</td><td>51.07 ± 19.73</td><td>.053</td><td>2.987 (12)</td><td>.011</td><td>23.571; [6.376, 40.767]</td><td>1.596 [0.349, 2.796]</td></tr><tr><th scope="row">Simplified NASA-TLX (1–7)</th><td>2.21 ± 0.97</td><td>3.99 ± 0.89</td><td>.890</td><td>−3.550 (12)</td><td>.004</td><td>−1.771; [−2.859, −0.684]</td><td>−1.898 [−3.161, −0.583]</td></tr></tbody>
 </table>
 </div>
 </figure>
-<p class="table-note">Levene p &gt; .05 for all outcomes shown, so the “Equal variances assumed” row is reported. P-values are two-sided and unadjusted.</p>
+<p class="table-note">Row selection follows the SPSS Levene test: equal variances assumed for Simple-task score (p = 1.000), SUS (p = .053) and NASA-TLX (p = .890); Welch's unequal-variances row for C1 planning score (Levene p = .001), giving t(6.676) = −2.502, p = .042. All p-values are two-sided and unadjusted. The 95% CI in the mean-difference column is for the between-group difference; the Cohen's d column includes its SPSS 95% confidence interval.</p>
 </div>
 <h3 class="results-subheading accent-subheading">Quantitative Results</h3>
 <p class="muted small">All group comparisons below use 7 valid participants per condition. Task scores are normalised to 0–100; completion times are converted to seconds for analysis and displayed as min:sec.</p>
@@ -1265,7 +1272,7 @@ p{line-height:1.75}
 <a class="result-chart" href="images/result_picture.png" rel="noopener" target="_blank">
 <img alt="Combined chart comparing simple and complex task scores, SUS and simplified NASA-TLX for CMO AI and Baseline groups." class="result-chart-image" loading="lazy" src="images/result_picture.png"/>
 </a>
-<p class="result-explanation">The overview compares simple-task scores, complex-task scores, SUS and simplified NASA-TLX. The CMO AI group had a higher mean simple-task score (77.50 vs 55.00), but this difference was not significant (t(12) = 2.01, p = .068). The Baseline group achieved a higher C1 score (95.23 vs 61.90; t(12) = −2.50, p = .028). Usability was higher with CMO AI (SUS: 74.64 vs 51.07; p = .011), while perceived workload was lower (NASA-TLX: 2.21 vs 3.98; p = .004).</p>
+<p class="result-explanation">The overview compares simple-task scores, complex-task scores, SUS and simplified NASA-TLX. The CMO AI group had a higher mean simple-task score (77.50 vs 55.00), but this difference was not significant (t(12) = 2.008, p = .068). The Baseline group achieved a higher C1 score (95.23 vs 61.90). Levene's test was significant for C1 (p = .001), so the Welch result is reported: t(6.676) = −2.502, p = .042. Usability was higher with CMO AI (SUS: 74.64 vs 51.07; p = .011), while perceived workload was lower (NASA-TLX: 2.21 vs 3.99; p = .004).</p>
 </figure>
 <figure class="result-figure">
 <figcaption>Figure 2. System Usability Scale (SUS) Response Distribution</figcaption>
@@ -1279,14 +1286,14 @@ p{line-height:1.75}
 <a class="result-chart" href="images/workload.png" rel="noopener" target="_blank">
 <img alt="Stacked bar chart showing six simplified NASA-TLX dimension-response distributions for CMO AI and Baseline groups." class="result-chart-image" height="926" loading="lazy" src="images/workload.png" width="1521"/>
 </a>
-<p class="result-explanation">The six workload dimensions were rated on a 1–7 scale. Performance was reverse-coded when calculating the overall workload composite. The CMO AI group reported lower workload (M = 2.21, SD = 0.98) than the Baseline group (M = 3.98, SD = 0.90), t(12) = −3.49, p = .004; lower scores indicate lower perceived workload.</p>
+<p class="result-explanation">The six workload dimensions were rated on a 1–7 scale. Performance was reverse-coded when calculating the overall workload composite. The CMO AI group reported lower workload (M = 2.21, SD = 0.97) than the Baseline group (M = 3.99, SD = 0.89), t(12) = −3.550, p = .004; lower scores indicate lower perceived workload.</p>
 </figure>
 <figure class="result-figure time-figure">
 <figcaption>Figure 4. Task Completion Time by Condition</figcaption>
 <a class="result-chart" href="images/time.png" rel="noopener" target="_blank">
 <img alt="Boxplots of S1 to S4 and C1 task completion times for CMO AI and Baseline groups, with min:sec time display." class="result-chart-image" height="2048" loading="lazy" src="images/time.png" width="3040"/>
 </a>
-<p class="result-explanation">Mean task times (CMO AI vs Baseline) were S1 1:00 vs 2:31, S2 2:16 vs 2:10, S3 1:45 vs 4:27, S4 1:17 vs 3:31, and C1 3:31 vs 5:51. For the planned block-level comparison, the CMO AI group completed S1–S4 in 6:17 on average, compared with 12:39 for Baseline (t(12) = −4.82, p &lt; .001). For C1, mean time was 3:31 vs 5:51 (t(12) = −2.62, p = .022). Shorter time indicates faster completion, not necessarily higher answer quality.</p>
+<p class="result-explanation">After converting these values to min:sec for display, the group mean times (CMO AI vs Baseline) were S1 1:00 vs 2:31, S2 2:16 vs 2:10, S3 1:45 vs 4:27, S4 1:17 vs 3:31, and C1 3:31 vs 5:51. The mean S1–S4 block time was 6:17 for CMO AI and 12:39 for Baseline; mean C1 time was 3:31 and 5:51, respectively. These are descriptive comparisons only: no inferential test was conducted on completion time, so no statistical significance is claimed. Shorter observed time indicates faster completion, not necessarily higher answer quality.</p>
 <p class="result-caveat">All participants' summed S1–S4 times were within the 15-minute block limit. The longest simple-block total was 12:46 in the CMO AI group and 14:01 in the Baseline group.</p>
 </figure>
 </div>
